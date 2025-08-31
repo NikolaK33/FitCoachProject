@@ -1,0 +1,13 @@
+public enum EquipmentType {
+    NONE,
+    DUMBBELLS,
+    BARBELL,
+    KETTLEBELL,
+    PULLUP_BAR,
+    JUMP_ROPE,
+    RESISTANCE_BANDS,
+    TREADMILL,
+    ROWING_MACHINE,
+    BIKE,
+    CROSSFIT_BOX
+}
